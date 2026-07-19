@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+p {
+  font-size: 10px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+div[class*="box"] {
+  width: 120px;
+  height: 40px;
+  background-color: lightblue;
+  border: 1px solid blue;
+  margin: 5px;
+}
+
+.left-box {
+  float: left; /* к левому  */
+}
+
+.right-box {
+  float: right; /* к правому */
+}
+
+.container::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.row {
+  clear: both;
+}
+.left-box-row2 {
+  float: left;
+}
+
+.right-box1-row2,
+.right-box2-row2,
+.right-box3-row2 {
+  float: right;
+}
+
+.left-box1-row3,
+.left-box2-row3 {
+  float: left;
+}
+.right-box1-row3,
+.right-box2-row3 {
+  float: right;
+}
+
+/* ROW 4_0*/
+.right-b1-row4_0 {
+  width: 120px;
+  height: 40px;
+  background-color: lightgreen;
+  float: right;
+  margin: 5px 10px 0 0;
+}
+.double {
+  float: right;
+}
+
+.right-b2-row4_0 {
+  width: 120px;
+  height: 15px;
+  margin: 0 0 10px 0;
+  background-color: lightgreen;
+  border: 1px solid blue;
+}
+
+.right-b3-row4_0 {
+  width: 120px;
+  height: 15px;
+  background-color: lightgreen;
+  border: 1px solid blue;
+}
+.double2 {
+  float: right;
+  width: 120px;
+  height: 40px;
+  margin: 5px;
+}
+
+/* ROW 4*/
+.right-b1-row4 {
+  width: 120px;
+  height: 40px;
+  background-color: lightgreen;
+  float: right;
+  margin: 0 10px 0 0;
+}
+.double {
+  float: right;
+  margin: 0 480px 0 0;
+}
+
+.right-b2-row4 {
+  width: 120px;
+  height: 15px;
+  margin: 0 0 10px 0;
+  background-color: lightgreen;
+  border: 1px solid blue;
+}
+
+.right-b3-row4 {
+  width: 120px;
+  height: 15px;
+  background-color: lightgreen;
+  border: 1px solid blue;
+}
+.double2 {
+  float: right;
+  width: 120px;
+  height: 40px;
+  margin: 5px;
+}
+/* ROW 4*/
